@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  TODO 案例1 任务：把本文件改名为 pom.xml，并完成以下补全
+    1. 继承 spring-boot-starter-parent:3.3.5
+    2. 设置 artifactId 为 practice1-bootstrap，groupId 任意
+    3. 引入 spring-boot-starter-web
+    4. 加入 spring-boot-maven-plugin（用于打 fat jar）
+
+  完成后用 mvn spring-boot:run 启动验证 /hello 端点。
+-->
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+    <modelVersion>4.0.0</modelVersion>
+
+    <!-- TODO 1: 在此处声明 parent -->
+
+
+    <!-- TODO 2: 在此处声明 groupId / artifactId / version / packaging -->
+
+
+    <properties>
+        <java.version>17</java.version>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    </properties>
+
+    <dependencies>
+        <!-- TODO 3: 在此处声明 spring-boot-starter-web 依赖 -->
+    </dependencies>
+
+    <build>
+        <plugins>
+            <!-- TODO 4: 在此处声明 spring-boot-maven-plugin -->
+        </plugins>
+    </build>
+</project>

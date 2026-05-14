@@ -1,0 +1,12 @@
+# 课件22 学生练习工程 - 主配置
+
+# 启动报告：观察案例 4 / 5 自动配置匹配情况
+debug: true
+
+myapp:
+  metrics:
+    # 案例 4 开关 —— 改为 true 或 false 或删除整段，重启后访问 /practice4/metrics 观察变化
+    enabled: false
+
+server:
+  port: 8080

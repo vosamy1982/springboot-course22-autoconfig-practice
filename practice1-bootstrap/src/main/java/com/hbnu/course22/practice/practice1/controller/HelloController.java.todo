@@ -1,0 +1,12 @@
+package com.hbnu.course22.practice.practice1.controller;
+
+// TODO 案例1 任务：把本文件改名为 HelloController.java 并补全：
+//   1. 在类上添加 @RestController 注解（需要 import）
+//   2. 编写一个 GET 方法，路径 /hello，返回 "Hello, Practice 1!" 字符串
+//      （需要 @GetMapping，需要 import）
+
+public class HelloController {
+
+    // TODO: 在此处补全 /hello GET 接口
+
+}

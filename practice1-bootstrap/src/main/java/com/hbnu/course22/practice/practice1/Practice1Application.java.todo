@@ -1,0 +1,13 @@
+package com.hbnu.course22.practice.practice1;
+
+// TODO 案例1 任务：把本文件改名为 Practice1Application.java 并补全：
+//   1. 在类上添加 @SpringBootApplication 注解（需要 import）
+//   2. 编写 main 方法，调用 SpringApplication.run(Practice1Application.class, args)（需要 import）
+//
+// 完成后用 mvn spring-boot:run 启动验证。访问 http://localhost:8081/hello 应返回 "Hello, Practice 1!"
+
+public class Practice1Application {
+
+    // TODO: 在此处补全 main 方法
+
+}
